@@ -25,10 +25,8 @@ This repository serves as a central record of hands-on exercises, mini-projects,
 | **Phase 2: Data & NLP** | Weeks 5–8 | Pandas, data cleaning, NLTK text processing, embeddings & similarity | Completed |
 | **Phase 3: Machine Learning** | Weeks 9–12 | Supervised learning, core algorithms, model evaluation, regression project | Completed |
 | **Phase 4: Generative AI & Prompt Engineering** | Weeks 13–14 | LLM fundamentals, Gemini API chatbot, structured prompt engineering | Completed |
-| **Phase 5: AI Application Engineering** | Week 15 | **TalentIQ — AI Resume Reviewer** (Streamlit + Gemini + ReportLab) | In Progress |
+| **Phase 5: AI Application Engineering** | Week 15 | **TalentIQ — AI Resume Reviewer** (Streamlit + Gemini + ReportLab) | Completed |
 | **Phase 6: Advanced AI Systems** | Weeks 16–24 | RAG, AI agents, APIs, evaluation, and production deployment | Upcoming |
-
-> **Note on Week 15:** Core application features and unit tests are implemented, while final documentation and GitHub verification are still pending.
 
 ---
 
@@ -48,7 +46,7 @@ This repository serves as a central record of hands-on exercises, mini-projects,
 
 ## Featured Projects
 
-### 1. TalentIQ — AI Resume Reviewer (`Week-15/` — In Progress)
+### 1. TalentIQ — AI Resume Reviewer (`Week-15/` — Completed)
 A SaaS-style Streamlit application that evaluates resumes against target job descriptions using the Gemini API (`gemini-3.5-flash-lite`).
 
 - **SaaS Interface:** Multi-page workspace (`Dashboard`, `Resume Analysis`, and a `Resume Builder` placeholder) with persistent **Light and Dark themes**.
@@ -57,7 +55,7 @@ A SaaS-style Streamlit application that evaluates resumes against target job des
 - **PDF Report Export:** Builds a formatted multi-section PDF report using **ReportLab Platypus**.
 - **Session History:** Tracks analyses run during the active session and allows restoring previous results, filenames, and job descriptions.
 
-*Status: In progress — `Resume Builder` is currently a placeholder, and final documentation and GitHub verification are pending.*
+*Status: Completed — `Resume Builder` is included as a Phase 2+ placeholder.*
 
 ---
 
@@ -109,7 +107,7 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 | **12** | End-to-End ML Project | [Student Performance Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction) — UCI regression pipeline | Completed |
 | **13** | LLM Fundamentals & Chatbot | [`Week-13/`](Week-13/) — Tokens, context windows, Gemini API chatbot | Completed |
 | **14** | Prompt Engineering | [`Week-14/`](Week-14/) — Role/few-shot prompting, JSON outputs, retry logic | Completed |
-| **15** | AI Resume Reviewer (TalentIQ) | [`Week-15/`](Week-15/) — Streamlit SaaS UI, PDF/DOCX parser, Gemini analyzer, PDF export | In Progress |
+| **15** | AI Resume Reviewer (TalentIQ) | [`Week-15/`](Week-15/) — Streamlit SaaS UI, PDF/DOCX parser, Gemini analyzer, PDF export | Completed |
 
 ### Upcoming Roadmap (Weeks 16–24)
 
@@ -228,9 +226,9 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 </details>
 
 <details>
-<summary><strong>Phase 5: AI Application Engineering — TalentIQ (Week 15 — In Progress)</strong></summary>
+<summary><strong>Phase 5: AI Application Engineering — TalentIQ (Week 15 — Completed)</strong></summary>
 
-#### Week 15: TalentIQ — AI Resume Reviewer (`Week-15/`) — In Progress
+#### Week 15: TalentIQ — AI Resume Reviewer (`Week-15/`) — Completed
 - `Week-15/app.py` — Streamlit SaaS UI with Light/Dark themes, Dashboard, Resume Analysis, session history, and a `Resume Builder` placeholder
 - `Week-15/resume_parser.py` — PDF (`pypdf`) and DOCX (`python-docx`) text extraction
 - `Week-15/ai_analyzer.py` — Gemini API (`gemini-3.5-flash-lite`) structured JSON analysis and validation
@@ -262,7 +260,7 @@ AI-Engineer-Learning-GitHub/
 ├── Week-11/                # Model evaluation & cross-validation
 ├── Week-13/                # LLM fundamentals & Gemini chatbot
 ├── Week-14/                # Prompt engineering summarizer
-└── Week-15/                # TalentIQ — AI Resume Reviewer (In Progress)
+└── Week-15/                # TalentIQ — AI Resume Reviewer
 ```
 
 *(Week 12 is hosted in its own repository: [Student-Performance-Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction).)*
@@ -334,4 +332,4 @@ python -m unittest discover -s . -p "test_*.py" -v
 - Build Retrieval-Augmented Generation (RAG) pipelines for grounded document Q&A.
 - Develop tool-using AI agents and backend inference services with FastAPI.
 - Practice systematic LLM evaluation, prompt testing, and containerization with Docker.
-- Complete Week 15 verification and expand the portfolio with production-ready AI systems.
+- Expand the portfolio with production-ready AI systems.
