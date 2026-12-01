@@ -1,762 +1,337 @@
-**# AI Engineer Learning**
+# AI Engineer Learning Journey
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.67-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Google%20Gemini-Gen%20AI%20SDK-2864E8?style=flat-square&logo=google&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white)
+![ReportLab](https://img.shields.io/badge/ReportLab-PDF%20Reports-101B35?style=flat-square)
 
+A structured 6-month learning portfolio documenting my progression from Python fundamentals and classical Machine Learning to LLM applications and Generative AI engineering.
 
-I am a beginner learning Python step by step by following a 6-month AI
+---
 
-Engineer roadmap. This repository contains my practice code and
+## About This Repository
 
-projects.
+This repository serves as a central record of hands-on exercises, mini-projects, and end-to-end applications built across a 24-week AI Engineering roadmap. Every week focuses on writing clean, testable Python code and applying concepts to practical workflows—from data cleaning and regression modeling to prompt engineering and AI-powered web apps.
 
+---
 
+## Learning Progress Overview
 
-**## Week 1: Python Fundamentals --- Completed**
+| Phase | Weeks | Focus Area | Status |
+| :--- | :--- | :--- | :--- |
+| **Phase 1: Foundations** | Weeks 1–4 | Python fundamentals, data structures, file I/O, Git & GitHub | Completed |
+| **Phase 2: Data & NLP** | Weeks 5–8 | Pandas, data cleaning, NLTK text processing, embeddings & similarity | Completed |
+| **Phase 3: Machine Learning** | Weeks 9–12 | Supervised learning, core algorithms, model evaluation, regression project | Completed |
+| **Phase 4: Generative AI & Prompt Engineering** | Weeks 13–14 | LLM fundamentals, Gemini API chatbot, structured prompt engineering | Completed |
+| **Phase 5: AI Application Engineering** | Week 15 | **TalentIQ — AI Resume Reviewer** (Streamlit + Gemini + ReportLab) | In Progress |
+| **Phase 6: Advanced AI Systems** | Weeks 16–24 | RAG, AI agents, APIs, evaluation, and production deployment | Upcoming |
 
+> **Note on Week 15:** Core application features and unit tests are implemented, while final documentation and GitHub verification are still pending.
 
+---
 
-**### Practice Files**
+## Technology Stack
 
+| Category | Tools & Libraries |
+| :--- | :--- |
+| **Language & Core** | Python 3.13, `unittest`, `json`, `csv`, `pathlib`, `python-dotenv` |
+| **Data & Visualization** | Pandas, NumPy, OpenPyXL, Matplotlib, Seaborn |
+| **Machine Learning** | Scikit-learn, Joblib |
+| **NLP & Embeddings** | NLTK, Sentence-Transformers, PyTorch (CPU / CUDA) |
+| **Generative AI** | Google Gen AI SDK (`google-genai`), Google Gemini API |
+| **Web UI & Documents** | Streamlit, `pypdf`, `python-docx`, ReportLab |
+| **Version Control** | Git, GitHub |
 
+---
 
-\-   `01\_variables\_and\_types.py` --- variables and basic data types
+## Featured Projects
 
-\-   `02\_input\_and\_calculations.py` --- user input and arithmetic
+### 1. TalentIQ — AI Resume Reviewer (`Week-15/` — In Progress)
+A SaaS-style Streamlit application that evaluates resumes against target job descriptions using the Gemini API (`gemini-3.5-flash-lite`).
 
-    operations
+- **SaaS Interface:** Multi-page workspace (`Dashboard`, `Resume Analysis`, and a `Resume Builder` placeholder) with persistent **Light and Dark themes**.
+- **Document Parsing:** Extracts text from uploaded **PDF** (`pypdf`) and **DOCX** (`python-docx`) resumes.
+- **AI Evaluation:** Generates structured JSON analysis with match score, matched skills, missing skills, strengths, weaknesses, and actionable recommendations.
+- **PDF Report Export:** Builds a formatted multi-section PDF report using **ReportLab Platypus**.
+- **Session History:** Tracks analyses run during the active session and allows restoring previous results, filenames, and job descriptions.
 
-\-   `03\_marks\_checker.py` --- if, elif, and else conditions
+*Status: In progress — `Resume Builder` is currently a placeholder, and final documentation and GitHub verification are pending.*
 
-\-   `04\_multiplication\_table.py` --- for loop and range
+---
 
-\-   `05\_while\_loop.py` --- while loop and countdown
+### 2. Student Performance Prediction (Week 12 — Completed)
+End-to-end regression project predicting students' final grades using the UCI Student Performance dataset.
 
-\-   `06\_number\_guessing\_game.py` --- number guessing game with hints
+- **Repository:** [Nischal-Chauhan/Student-Performance-Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction)
+- **Workflow:** Exploratory data analysis, preprocessing, model comparison (Linear Regression, Random Forest, Gradient Boosting, Decision Tree), `GridSearchCV` hyperparameter tuning, and Joblib model persistence.
+- **Best Model Results (Tuned Random Forest Regressor):**
+  - **MAE:** `2.99`
+  - **RMSE:** `3.76`
+  - **R² Score:** `0.312`
 
+*Note: Predictive performance is limited and intended for learning purposes rather than real-world student assessment.*
 
+---
 
-**## Week 2: Functions \& Data Structures --- Completed**
-
-
-
-**### Practice Files**
-
-
-
-\-   `01\_functions.py` --- functions, arguments, return values, and scope
-
-\-   `02\_lists.py` --- lists, indexing, updating, adding, counting, and
-
-    looping
-
-\-   `03\_dictionaries.py` --- key-value pairs
-
-\-   `04\_tuples.py` --- tuples and indexing
-
-\-   `05\_sets.py` --- unique values and adding items
-
-\-   `06\_student\_marks\_analyzer.py` --- average, highest and lowest
-
-    marks, and pass/fail result
-
-\-   `07\_todo\_list.py` --- add and display tasks
-
-
-
-**## Week 3: Writing Real Python Code --- Completed**
-
-
-
-**### Practice Files**
-
-
-
-\-   `01\_modules\_and\_imports.py` --- using the built-in `math` and
-
-    `random` modules
-
-\-   `02\_file\_handling.py` --- writing to and reading from a text file
-
-\-   `03\_error\_handling.py` --- handling invalid input with `try` and
-
-    `except`
-
-\-   `04\_debugging\_practice.py` --- finding and fixing a variable name
-
-    error
-
-\-   `05\_csv\_reader.py` --- reading student marks from a CSV file and
-
-    calculating the average, highest, and lowest marks
-
-\-   `students.csv` --- sample student marks data
-
-\-   `learning\_note.txt` --- text file used for file handling practice
-
-
-
-**## Week 4: Git and GitHub**
-
-
-
-**### Practice**
-
-
-
-\-   `Week-04/01\_git\_branch\_practice.md` --- Git branches and basic
-
-    workflow practice
-
-
-
-**## Week 5: Data Handling with Pandas --- Completed**
-
-
-
-**### Practice Files**
-
-
-
-\-   `Week-05/01\_pandas\_intro.py` --- DataFrames, CSV loading, filtering,
-
-    sorting, grouping, and basic data exploration
-
-\-   `Week-05/02\_excel\_reader.py` --- exporting CSV data to Excel and
-
-    reading Excel files
-
-\-   `Week-05/03\_student\_data\_analysis.py` --- analysing student marks
-
-    with Pandas
-
-\-   `Week-05/04\_iris\_dataset\_analysis.py` --- exploring the Iris dataset
-
-    with Pandas
-
-\-   `Week-05/students.csv` --- sample student marks data
-
-\-   `Week-05/students.xlsx` --- generated Excel workbook
-
-\-   `Week-05/iris.csv` --- Iris dataset
-
-
-
-Iris dataset source: R. A. Fisher (1936), \[UCI Machine Learning
-
-Repository](https://archive.ics.uci.edu/dataset/53/iris), CC BY 4.0.
-
-
-
-**## Week 6: Data Cleaning \& Preparation**
-
-
-
-**### Practice Files**
-
-
-
-\-   `Week-06/messy\_students.csv` --- sample data with a missing mark and
-
-    duplicate row
-
-\-   `Week-06/01\_inspect\_messy\_data.py` --- inspecting missing values and
-
-    duplicate rows
-
-\-   `Week-06/02\_clean\_student\_data.py` --- removing missing and
-
-    duplicate records and adding a pass/fail feature
-
-\-   `Week-06/03\_fill\_missing\_marks.py` --- filling missing marks using
-
-    the average
-
-\-   `Week-06/04\_student\_data\_cleaning\_project.py` --- complete data
-
-    cleaning project, feature creation, scaling, and saving the final
-
-    CSV
-
-\-   `Week-06/final\_cleaned\_students.csv` --- final cleaned dataset
-
-
-
-**## Week 7: Text Processing Basics**
-
-
-
-**### Practice Files**
-
-
-
-\-   `Week-07/01\_text\_basics.py` --- lowercase, punctuation removal,
-
-    tokenization, and stopwords
-
-\-   `Week-07/02\_stemming.py` --- reducing words with Porter stemming
-
-\-   `Week-07/03\_lemmatization.py` --- converting words to dictionary
-
-    base forms
-
-\-   `Week-07/04\_text\_cleaning\_pipeline.py` --- text-cleaning pipeline
-
-    using NLTK
-
-
-
-**### NLTK Data Setup**
-
-
-
-``` bash
-
-python -m nltk.downloader stopwords wordnet
-
+### 3. Prompt-Engineered Text Summarizer (`Week-14/01_prompt_summarizer.py` — Completed)
+AI text summarizer built with the Google Gen AI SDK using structured prompting.
+
+- Supports short (1–2 sentences), medium (3–5 sentences), and detailed (6–8 sentences) summaries.
+- Enforces **exactly 3 key points** in structured **JSON** output.
+- Includes input validation and automatic retry handling on temporary `503` API errors.
+
+---
+
+### 4. Gemini Interactive Chatbot (`Week-13/03_gemini_chatbot.py` — Completed)
+Interactive command-line chatbot connected to the Google Gemini API using `google-genai` and `.env`-based secret management.
+
+---
+
+## Six-Month Learning Roadmap (Weeks 1–24)
+
+### Completed & Active Weeks (Weeks 1–15)
+
+| Week | Topic | Key Deliverable / Folder | Status |
+| :--- | :--- | :--- | :--- |
+| **01** | Python Fundamentals | [`Week-01/`](Week-01/) — Variables, conditionals, loops, number guessing game | Completed |
+| **02** | Functions & Data Structures | [`Week-02/`](Week-02/) — Functions, lists, dicts, tuples, sets, marks analyzer, to-do list | Completed |
+| **03** | Writing Real Python Code | [`Week-03/`](Week-03/) — Modules, file I/O, error handling, debugging, CSV reader | Completed |
+| **04** | Git & GitHub | [`Week-04/`](Week-04/) — Branching & workflow practice | Completed |
+| **05** | Data Handling with Pandas | [`Week-05/`](Week-05/) — DataFrames, Excel I/O, student & Iris dataset analysis | Completed |
+| **06** | Data Cleaning & Preparation | [`Week-06/`](Week-06/) — Missing values, duplicates, feature creation, scaling | Completed |
+| **07** | Text Processing Basics | [`Week-07/`](Week-07/) — Tokenization, stopwords, stemming, lemmatization (NLTK) | Completed |
+| **08** | Embeddings & Similarity | [`Week-08/`](Week-08/) — Vectors, cosine similarity, Bag-of-Words, semantic search | Completed |
+| **09** | ML Foundations | [`Week-09/`](Week-09/) — `train_test_split`, Logistic Regression pass/fail model | Completed |
+| **10** | Core ML Algorithms | [`Week-10/`](Week-10/) — Linear/Logistic Regression, KNN, Decision Trees, model comparison | Completed |
+| **11** | Model Evaluation | [`Week-11/`](Week-11/) — Precision, Recall, F1, Confusion Matrix, 5-fold CV, error analysis | Completed |
+| **12** | End-to-End ML Project | [Student Performance Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction) — UCI regression pipeline | Completed |
+| **13** | LLM Fundamentals & Chatbot | [`Week-13/`](Week-13/) — Tokens, context windows, Gemini API chatbot | Completed |
+| **14** | Prompt Engineering | [`Week-14/`](Week-14/) — Role/few-shot prompting, JSON outputs, retry logic | Completed |
+| **15** | AI Resume Reviewer (TalentIQ) | [`Week-15/`](Week-15/) — Streamlit SaaS UI, PDF/DOCX parser, Gemini analyzer, PDF export | In Progress |
+
+### Upcoming Roadmap (Weeks 16–24)
+
+| Weeks | Planned Focus Areas | Status |
+| :--- | :--- | :--- |
+| **16–18** | Retrieval-Augmented Generation (RAG), vector search, and document Q&A | Upcoming |
+| **19–21** | AI agents, tool calling, and backend API development (FastAPI) | Upcoming |
+| **22–24** | LLM evaluation, containerization, deployment, and capstone portfolio polish | Upcoming |
+
+---
+
+## Detailed Weekly Learning Notes
+
+<details>
+<summary><strong>Phase 1: Python & Git Foundations (Weeks 1–4)</strong></summary>
+
+#### Week 1: Python Fundamentals (`Week-01/`) — Completed
+- `Week-01/01_variables_and_types.py` — Variables and basic data types
+- `Week-01/02_input_and_calculations.py` — User input and arithmetic operations
+- `Week-01/03_marks_checker.py` — `if`, `elif`, and `else` conditions
+- `Week-01/04_multiplication_table.py` — `for` loop and `range`
+- `Week-01/05_while_loop.py` — `while` loop and countdown
+- `Week-01/06_number_guessing_game.py` — Number guessing game with hints
+
+#### Week 2: Functions & Data Structures (`Week-02/`) — Completed
+- `Week-02/01_functions.py` — Functions, arguments, return values, and scope
+- `Week-02/02_lists.py` — Lists, indexing, updating, adding, counting, and looping
+- `Week-02/03_dictionaries.py` — Key-value pairs
+- `Week-02/04_tuples.py` — Tuples and indexing
+- `Week-02/05_sets.py` — Unique values and adding items
+- `Week-02/06_student_marks_analyzer.py` — Average, highest/lowest marks, and pass/fail result
+- `Week-02/07_todo_list.py` — Add and display tasks
+
+#### Week 3: Writing Real Python Code (`Week-03/`) — Completed
+- `Week-03/01_modules_and_imports.py` — Built-in `math` and `random` modules
+- `Week-03/02_file_handling.py` — Reading and writing `Week-03/learning_note.txt`
+- `Week-03/03_error_handling.py` — Handling invalid input with `try` / `except`
+- `Week-03/04_debugging_practice.py` — Finding and fixing variable name errors
+- `Week-03/05_csv_reader.py` — Reading `Week-03/students.csv` and computing summary stats
+
+#### Week 4: Git and GitHub (`Week-04/`) — Completed
+- `Week-04/01_git_branch_practice.md` — Git branches and basic workflow practice
+
+</details>
+
+<details>
+<summary><strong>Phase 2: Data Handling, NLP & Embeddings (Weeks 5–8)</strong></summary>
+
+#### Week 5: Data Handling with Pandas (`Week-05/`) — Completed
+- `Week-05/01_pandas_intro.py` — DataFrames, CSV loading, filtering, sorting, and grouping
+- `Week-05/02_excel_reader.py` — Exporting CSV data to Excel (`Week-05/students.xlsx`) and reading Excel files
+- `Week-05/03_student_data_analysis.py` — Analyzing `Week-05/students.csv` with Pandas
+- `Week-05/04_iris_dataset_analysis.py` — Exploring `Week-05/iris.csv`
+- *Iris dataset source: R. A. Fisher (1936), [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/53/iris), CC BY 4.0.*
+
+#### Week 6: Data Cleaning & Preparation (`Week-06/`) — Completed
+- `Week-06/01_inspect_messy_data.py` — Inspecting missing values and duplicate rows in `Week-06/messy_students.csv`
+- `Week-06/02_clean_student_data.py` — Removing missing/duplicate records and adding a pass/fail feature
+- `Week-06/03_fill_missing_marks.py` — Imputing missing marks using the mean
+- `Week-06/04_student_data_cleaning_project.py` — End-to-end cleaning, feature creation, scaling, and exporting `Week-06/final_cleaned_students.csv`
+
+#### Week 7: Text Processing Basics (`Week-07/`) — Completed
+- `Week-07/01_text_basics.py` — Lowercasing, punctuation removal, tokenization, and stopwords
+- `Week-07/02_stemming.py` — Porter stemming
+- `Week-07/03_lemmatization.py` — Converting words to dictionary base forms
+- `Week-07/04_text_cleaning_pipeline.py` — Text-cleaning pipeline using NLTK
+- **NLTK Setup:** `python -m nltk.downloader stopwords wordnet`
+
+#### Week 8: Embeddings & Similarity (`Week-08/`) — Completed
+- `Week-08/01_vectors.py` — Representing words as numerical vectors
+- `Week-08/02_cosine_similarity.py` — Comparing vectors with cosine similarity
+- `Week-08/03_bag_of_words.py` — Word-count vectors and text comparison
+- `Week-08/04_real_embeddings.py` — Generating sentence embeddings with a pretrained model
+- `Week-08/05_semantic_search.py` — Finding the closest sentence to a query
+- *Note: First run downloads the public model (cached locally) and uses CUDA if an NVIDIA GPU is available, otherwise falling back to CPU.*
+
+</details>
+
+<details>
+<summary><strong>Phase 3: Classical Machine Learning (Weeks 9–12)</strong></summary>
+
+#### Week 9: Machine Learning Foundations (`Week-09/`) — Completed
+- Covered supervised vs. unsupervised learning, `train_test_split()`, Logistic Regression, `model.fit()`, `model.predict()`, and accuracy score.
+- Files: `Week-09/01_train_test_split.py`, `Week-09/02_student_ml_project.py`, `Week-09/03_train_student_model.py`.
+- *Note: Uses a small sample dataset for learning purposes; accuracy is not representative of real-world performance.*
+
+#### Week 10: Core Machine Learning Algorithms (`Week-10/`) — Completed
+- Covered Linear Regression, Logistic Regression, K-Nearest Neighbors (KNN), and Decision Trees using Pandas, NumPy, and Scikit-learn.
+- Files: `Week-10/01_linear_regression.py` through `Week-10/06_student_performance_prediction.py`.
+- *Note: Small sample datasets used for educational purposes.*
+
+#### Week 11: Model Evaluation (`Week-11/`) — Completed
+- Covered Accuracy, Precision, Recall, F1 Score, Confusion Matrix, 5-Fold Cross-Validation, and Error Analysis.
+- Files: `Week-11/01_model_evaluation_metrics.py` through `Week-11/04_model_evaluation_report.py`.
+- *Note: Small sample dataset used for learning purposes.*
+
+#### Week 12: Student Performance Prediction Project — Completed
+- Dedicated repository: [Student-Performance-Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction)
+- Compared Linear Regression, Random Forest Regressor, Gradient Boosting Regressor, and Decision Tree Regressor on the UCI Student Performance dataset.
+- Best model (Tuned Random Forest Regressor): **MAE: `2.99`**, **RMSE: `3.76`**, **R²: `0.312`**.
+
+</details>
+
+<details>
+<summary><strong>Phase 4: Generative AI & Prompt Engineering (Weeks 13–14)</strong></summary>
+
+#### Week 13: LLM Fundamentals & Gemini Chatbot (`Week-13/`) — Completed
+- Covered LLM inference, tokens, context windows, hallucinations/limitations, API error handling, and request timeouts.
+- Files: `Week-13/01_llm_fundamentals.py`, `Week-13/02_tokens_and_context.py`, `Week-13/03_gemini_chatbot.py`.
+- Uses `google-genai` and `python-dotenv` with API keys stored in a local `.env` file (excluded by `.gitignore`).
+
+#### Week 14: Prompt Engineering (`Week-14/`) — Completed
+- Covered role-based prompting, few-shot prompting, structured JSON outputs, dynamic prompt generation, and automatic retry on `503` errors.
+- File: `Week-14/01_prompt_summarizer.py`.
+
+</details>
+
+<details>
+<summary><strong>Phase 5: AI Application Engineering — TalentIQ (Week 15 — In Progress)</strong></summary>
+
+#### Week 15: TalentIQ — AI Resume Reviewer (`Week-15/`) — In Progress
+- `Week-15/app.py` — Streamlit SaaS UI with Light/Dark themes, Dashboard, Resume Analysis, session history, and a `Resume Builder` placeholder
+- `Week-15/resume_parser.py` — PDF (`pypdf`) and DOCX (`python-docx`) text extraction
+- `Week-15/ai_analyzer.py` — Gemini API (`gemini-3.5-flash-lite`) structured JSON analysis and validation
+- `Week-15/report_generator.py` — ReportLab Platypus PDF report generation
+- `Week-15/test_resume_parser.py`, `Week-15/test_ai_analyzer.py` — Unit test suite (`unittest`)
+
+</details>
+
+---
+
+## Repository Structure
+
+```text
+AI-Engineer-Learning-GitHub/
+├── .gitignore
+├── README.md
+├── requirements.txt
+├── requirements-gpu.txt
+├── Week-01/                # Python fundamentals
+├── Week-02/                # Functions & data structures
+├── Week-03/                # Modules, file I/O, error handling, CSV
+├── Week-04/                # Git & GitHub workflow notes
+├── Week-05/                # Pandas & Excel/CSV/Iris analysis
+├── Week-06/                # Data cleaning & preparation
+├── Week-07/                # NLTK text processing pipeline
+├── Week-08/                # Embeddings & semantic search
+├── Week-09/                # ML foundations (Logistic Regression)
+├── Week-10/                # Core ML algorithms & comparisons
+├── Week-11/                # Model evaluation & cross-validation
+├── Week-13/                # LLM fundamentals & Gemini chatbot
+├── Week-14/                # Prompt engineering summarizer
+└── Week-15/                # TalentIQ — AI Resume Reviewer (In Progress)
 ```
 
-
-
-**## Week 8: Embeddings \& Similarity**
-
-
-
-**### Practice Files**
-
-
-
-\-   `Week-08/01\_vectors.py` --- representing words with number vectors
-
-\-   `Week-08/02\_cosine\_similarity.py` --- comparing vectors using cosine
-
-    similarity
-
-\-   `Week-08/03\_bag\_of\_words.py` --- creating word-count vectors and
-
-    comparing text
-
-\-   `Week-08/04\_real\_embeddings.py` --- generating sentence embeddings
-
-    with a pretrained model
-
-\-   `Week-08/05\_semantic\_search.py` --- finding the closest sentence to
-
-    a query
-
-
-
-The first run downloads the public model and requires an internet
-
-connection.
-
-
-
-The scripts automatically use CUDA when a compatible NVIDIA GPU is
-
-available; otherwise, they fall back to CPU. The downloaded model is
-
-cached for future runs.
-
-
-
-**## Week 9: Machine Learning Foundations --- Completed**
-
-
-
-**### Concepts Covered**
-
-
-
-\-   Supervised and unsupervised learning
-
-\-   Training and testing datasets
-
-\-   Data splitting using `train\_test\_split()`
-
-\-   Introduction to Logistic Regression
-
-\-   Training models using `model.fit()`
-
-\-   Making predictions using `model.predict()`
-
-\-   Evaluating models using accuracy score
-
-
-
-**### Practice Projects**
-
-
-
-\-   `Week-09/01\_train\_test\_split.py` --- splitting student data into
-
-    training and testing datasets
-
-\-   `Week-09/02\_student\_ml\_project.py` --- preparing and displaying
-
-    student training and testing data
-
-\-   `Week-09/03\_train\_student\_model.py` --- training a Logistic
-
-    Regression model and predicting student results
-
-
-
-**### Libraries Used**
-
-
-
-\-   Scikit-learn
-
-
-
-**### Key Learning**
-
-
-
-Built a basic student pass/fail prediction model using study hours as
-
-input features.
-
-
-
-Note: This project uses a very small sample dataset for learning
-
-purposes. Its accuracy is not representative of real-world performance.
-
-
-
-**## Week 10: Core Machine Learning Algorithms --- Completed**
-
-
-
-**### Concepts Covered**
-
-
-
-\-   Linear Regression for predicting numerical values
-
-\-   Logistic Regression for classification
-
-\-   K-Nearest Neighbors (KNN) classification
-
-\-   Decision Tree classification
-
-\-   Training and testing different machine learning models
-
-\-   Comparing model predictions and performance
-
-\-   Making predictions using trained models
-
-
-
-**### Practice Projects**
-
-
-
-\-   `Week-10/01\_linear\_regression.py` --- learning numerical prediction
-
-    using Linear Regression
-
-\-   `Week-10/02\_logistic\_regression.py` --- classification using
-
-    Logistic Regression
-
-\-   `Week-10/03\_knn\_classifier.py` --- classification using K-Nearest
-
-    Neighbors
-
-\-   `Week-10/04\_decision\_tree.py` --- classification using Decision Tree
-
-\-   `Week-10/05\_compare\_models.py` --- comparing different machine
-
-    learning algorithms
-
-\-   `Week-10/06\_student\_performance\_prediction.py` --- predicting
-
-    student performance using study hours
-
-
-
-**### Libraries Used**
-
-
-
-\-   Pandas
-
-\-   NumPy
-
-\-   Scikit-learn
-
-
-
-**### Key Learning**
-
-
-
-Learned how different machine learning algorithms work and built a
-
-student performance prediction project using study hours to predict
-
-marks and pass/fail results.
-
-
-
-Note: These projects use small sample datasets for learning purposes.
-
-Their predictions and accuracy scores are not representative of
-
-real-world performance.
-
-
-
-**## Week 11: Model Evaluation --- Completed**
-
-
-
-**### Concepts Covered**
-
-
-
-\-   Accuracy, Precision, Recall, and F1 Score
-
-\-   Confusion Matrix
-
-\-   5-Fold Cross-validation
-
-\-   Model Error Analysis
-
-\-   Evaluating machine learning model performance
-
-\-   Identifying and analysing incorrect predictions
-
-
-
-**### Practice Projects**
-
-
-
-\-   `Week-11/01\_model\_evaluation\_metrics.py` --- calculating accuracy,
-
-    precision, recall, F1 score, and confusion matrix
-
-\-   `Week-11/02\_cross\_validation.py` --- evaluating model performance
-
-    using 5-fold cross-validation
-
-\-   `Week-11/03\_model\_error\_analysis.py` --- identifying incorrect
-
-    predictions and calculating accuracy and error rate
-
-\-   `Week-11/04\_model\_evaluation\_report.py` --- complete model
-
-    evaluation project combining evaluation metrics, confusion matrix,
-
-    cross-validation, and error analysis
-
-
-
-**### Libraries Used**
-
-
-
-\-   Scikit-learn
-
-
-
-**### Key Learning**
-
-
-
-Learned how to evaluate machine learning models beyond accuracy, measure
-
-performance across multiple folds, interpret confusion matrices, and
-
-investigate incorrect predictions.
-
-
-
-Built a complete student performance model evaluation report using
-
-Logistic Regression.
-
-
-
-Note: The final project uses a small sample dataset for learning
-
-purposes. Its evaluation results are not representative of real-world
-
-model performance.
-
-
-
-**## Week 12: Student Performance Prediction Project --- Completed**
-
-
-
-**### Project Overview**
-
-
-
-Built a machine learning project to predict students' final grades using
-
-the UCI Student Performance dataset.
-
-
-
-The project covers the complete machine learning workflow, from dataset
-
-inspection and exploratory data analysis to model training, evaluation,
-
-hyperparameter tuning, and making predictions.
-
-
-
-**### Concepts Covered**
-
-
-
-\-   Dataset inspection and exploratory data analysis
-
-\-   Data visualization and feature relationships
-
-\-   Numerical and categorical feature preparation
-
-\-   Data preprocessing using Scikit-learn
-
-\-   Training and testing data splitting
-
-\-   Linear Regression
-
-\-   Random Forest Regressor
-
-\-   Gradient Boosting Regressor
-
-\-   Decision Tree Regressor
-
-\-   Model comparison and evaluation
-
-\-   Hyperparameter tuning using GridSearchCV
-
-\-   Saving and loading trained models using Joblib
-
-
-
-**### Project Repository**
-
-
-
-\-   \[Student Performance
-
-    Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction)
-
-
-
-**### Models Compared**
-
-
-
-\-   Linear Regression
-
-\-   Random Forest Regressor
-
-\-   Gradient Boosting Regressor
-
-\-   Decision Tree Regressor
-
-
-
-**### Best Model Results**
-
-
-
-Tuned Random Forest Regressor:
-
-
-
-\-   MAE: 2.99
-
-\-   RMSE: 3.76
-
-\-   R² Score: 0.312
-
-
-
-**### Libraries Used**
-
-
-
-\-   Python
-
-\-   Pandas
-
-\-   NumPy
-
-\-   Matplotlib
-
-\-   Seaborn
-
-\-   Scikit-learn
-
-\-   Joblib
-
-
-
-**### Key Learning**
-
-
-
-Learned how to build a complete machine learning regression project,
-
-compare different algorithms, evaluate model performance, tune
-
-hyperparameters, and save a trained model for future predictions.
-
-
-
-Note: The model's predictive performance is limited and is intended for
-
-learning purposes, not real-world student assessment.
-
-
-
-
-
-\## Week 13: LLM Fundamentals \& Gemini Chatbot --- Completed
-
-
-
-\### Concepts Covered
-
-
-
-\- Large Language Models (LLMs) and how they generate responses
-
-\- Prompts and inference
-
-\- Tokens and context windows
-
-\- Limitations of LLMs, including hallucinations, outdated information, bias, and context limits
-
-\- Connecting Python applications to the Gemini API
-
-\- Handling API errors and request timeouts
-
-
-
-\### Practice Files
-
-
-
-\- `Week-13/01\_llm\_fundamentals.py` --- introduction to Large Language Models, prompts, and inference
-
-\- `Week-13/02\_tokens\_and\_context.py` --- tokens and context windows
-
-\- `Week-13/03\_gemini\_chatbot.py` --- interactive chatbot built with the Google Gemini API
-
-
-
-\### Libraries and Tools Used
-
-
-
-\- Python
-
-\- Google Gen AI SDK (`google-genai`)
-
-\- `python-dotenv`
-
-\- Google Gemini API
-
-
-
-\### Key Learning
-
-
-
-Learned the fundamentals of LLMs, how tokens and context windows work, and common limitations of language models. Built an interactive Python chatbot using the Gemini API and stored the API key in a local `.env` file rather than hard-coding it in the source code.
-
-
-
-Note: The Gemini API requires an API key. The `.env` file containing the key is excluded from Git using `.gitignore`; never commit or share API keys.
-
-
-
-\## Week 14: Prompt Engineering --- Completed
-
-
-
-\### Concepts Covered
-
-
-
-\- Role-based prompting
-
-\- Few-shot prompting
-
-\- Structured outputs using JSON
-
-\- Prompt iteration and improvement
-
-\- Dynamic prompt generation based on user input
-
-\- Handling API errors and temporary server failures
-
-\- Automatic retry mechanism
-
-
-
-\### Practice Project
-
-
-
-\- `Week-14/01\_prompt\_summarizer.py` --- AI-powered text summarizer using the Gemini API
-
-
-
-\### Project Features
-
-
-
-\- Short summaries (1–2 sentences)
-
-\- Medium summaries (3–5 sentences)
-
-\- Detailed summaries (6–8 sentences)
-
-\- Exactly 3 key points in the generated output
-
-\- Structured JSON responses
-
-\- Automatic retry when the Gemini API returns a temporary 503 error
-
-\- Input validation and error handling
-
-
-
-\### Libraries and Tools Used
-
-
-
-\- Python
-
-\- Google Gen AI SDK (`google-genai`)
-
-\- `python-dotenv`
-
-\- JSON
-
-\- Google Gemini API
-
-
-
-\### Key Learning
-
-
-
-Learned how to design and improve prompts, control the structure and length of AI-generated summaries, request structured JSON output, and handle temporary API failures using an automatic retry mechanism.
-
-
-
-Note: The Gemini API requires an API key. The `.env` file containing the key is excluded from Git using `.gitignore`; never commit or share API keys.
-
-
-
+*(Week 12 is hosted in its own repository: [Student-Performance-Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction).)*
+
+---
+
+## Installation & Setup
+
+### 1. Clone the Repository
+```powershell
+git clone https://github.com/Nischal-Chauhan/AI-Engineer-Learning.git
+cd AI-Engineer-Learning
+```
+
+### 2. Create & Activate a Virtual Environment (PowerShell)
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+### 3. Install Core Dependencies (Weeks 5–8)
+
+**CPU / Standard:**
+```powershell
+pip install -r requirements.txt
+```
+Installs `pandas==3.1.0`, `openpyxl==3.1.5`, `nltk==3.10.4`, and `sentence-transformers==6.2.0`.
+
+**NVIDIA GPU (Optional — CUDA):**
+```powershell
+pip install -r requirements-gpu.txt
+```
+Inherits `requirements.txt` and installs the CUDA-enabled PyTorch build (`torch==2.14.1` via the `cu132` index). Requires compatible NVIDIA GPU hardware and up-to-date NVIDIA drivers.
+
+### 4. Install Project-Specific Dependencies (Weeks 13–15)
+The root `requirements.txt` does not include the Generative AI, Streamlit, or document-processing packages used in Weeks 13–15.
+
+**Weeks 13–14 (Gemini Chatbot & Prompt Summarizer):**
+```powershell
+pip install google-genai==3.3.0 python-dotenv==1.2.4
+```
+
+**Week 15 (TalentIQ — AI Resume Reviewer):**
+```powershell
+pip install streamlit==1.67.0 google-genai==3.3.0 pypdf==7.1.1 python-docx==1.2.0 reportlab==5.1.0 python-dotenv==1.2.4
+```
+
+### 5. Configure Environment Variables (Weeks 13–15)
+Projects using the Google Gemini API load `GEMINI_API_KEY` from `Week-13/.env` (excluded from Git via `.gitignore`):
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+> **Security Note:** Never commit `.env` files, API keys, or credentials to version control.
+
+### 6. Run TalentIQ (Week 15) & Unit Tests
+```powershell
+cd Week-15
+streamlit run app.py
+```
+Run unit tests:
+```powershell
+python -m unittest discover -s . -p "test_*.py" -v
+```
+
+---
+
+## Future Learning Goals
+
+- Build Retrieval-Augmented Generation (RAG) pipelines for grounded document Q&A.
+- Develop tool-using AI agents and backend inference services with FastAPI.
+- Practice systematic LLM evaluation, prompt testing, and containerization with Docker.
+- Complete Week 15 verification and expand the portfolio with production-ready AI systems.
