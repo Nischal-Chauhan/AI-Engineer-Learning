@@ -26,7 +26,8 @@ This repository serves as a central record of hands-on exercises, mini-projects,
 | **Phase 3: Machine Learning** | Weeks 9–12 | Supervised learning, core algorithms, model evaluation, regression project | Completed |
 | **Phase 4: Generative AI & Prompt Engineering** | Weeks 13–14 | LLM fundamentals, Gemini API chatbot, structured prompt engineering | Completed |
 | **Phase 5: AI Application Engineering** | Week 15 | **TalentIQ — AI Resume Reviewer** (Streamlit + Gemini + ReportLab) | Completed |
-| **Phase 6: Advanced AI Systems** | Weeks 16–24 | RAG, AI agents, APIs, evaluation, and production deployment | Upcoming |
+| **Phase 6: Responsible AI** | Week 16 | **Safer Gemini CLI Chatbot** (system instructions, guardrails, mocked tests) | Completed |
+| **Phase 7: Advanced AI Systems** | Weeks 17–24 | RAG, AI agents, APIs, evaluation, and production deployment | Upcoming |
 
 ---
 
@@ -89,7 +90,7 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 
 ## Six-Month Learning Roadmap (Weeks 1–24)
 
-### Completed & Active Weeks (Weeks 1–15)
+### Completed Weeks (Weeks 1–16)
 
 | Week | Topic | Key Deliverable / Folder | Status |
 | :--- | :--- | :--- | :--- |
@@ -108,12 +109,13 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 | **13** | LLM Fundamentals & Chatbot | [`Week-13/`](Week-13/) — Tokens, context windows, Gemini API chatbot | Completed |
 | **14** | Prompt Engineering | [`Week-14/`](Week-14/) — Role/few-shot prompting, JSON outputs, retry logic | Completed |
 | **15** | AI Resume Reviewer (TalentIQ) | [`Week-15/`](Week-15/) — Streamlit SaaS UI, PDF/DOCX parser, Gemini analyzer, PDF export | Completed |
+| **16** | Responsible AI — Safer Gemini CLI Chatbot | [`Week-16/`](Week-16/) — System instructions, injection checks, guardrails, 12 passing unit tests | Completed |
 
-### Upcoming Roadmap (Weeks 16–24)
+### Upcoming Roadmap (Weeks 17–24)
 
 | Weeks | Planned Focus Areas | Status |
 | :--- | :--- | :--- |
-| **16–18** | Retrieval-Augmented Generation (RAG), vector search, and document Q&A | Upcoming |
+| **17–18** | Retrieval-Augmented Generation (RAG), vector search, and document Q&A | Upcoming |
 | **19–21** | AI agents, tool calling, and backend API development (FastAPI) | Upcoming |
 | **22–24** | LLM evaluation, containerization, deployment, and capstone portfolio polish | Upcoming |
 
@@ -237,6 +239,16 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 
 </details>
 
+<details>
+<summary><strong>Phase 6: Responsible AI — Safer Gemini CLI Chatbot (Week 16 — Completed)</strong></summary>
+
+#### Week 16: Responsible AI — Safer Gemini CLI Chatbot (`Week-16/`) — Completed
+- `Week-16/safe_chatbot.py` — Safer Gemini CLI chatbot implementing system instructions, prompt-injection checks, input validation (empty & 1,500-character limit), delimiter escaping (`<user_input>...</user_input>`), and sanitized error handling
+- `Week-16/test_safe_chatbot.py` — Mocked `unittest` suite with 12 passing unit tests covering normal flow, guardrails, delimiter neutralization, `EOFError` cleanup, and error sanitization
+- Reuses the existing `Week-13/.venv` virtual environment and dependencies (`google-genai`, `python-dotenv`)
+
+</details>
+
 ---
 
 ## Repository Structure
@@ -260,7 +272,8 @@ AI-Engineer-Learning-GitHub/
 ├── Week-11/                # Model evaluation & cross-validation
 ├── Week-13/                # LLM fundamentals & Gemini chatbot
 ├── Week-14/                # Prompt engineering summarizer
-└── Week-15/                # TalentIQ — AI Resume Reviewer
+├── Week-15/                # TalentIQ — AI Resume Reviewer
+└── Week-16/                # Responsible AI — Safer Gemini CLI Chatbot
 ```
 
 *(Week 12 is hosted in its own repository: [Student-Performance-Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction).)*
@@ -295,10 +308,11 @@ pip install -r requirements-gpu.txt
 ```
 Inherits `requirements.txt` and installs the CUDA-enabled PyTorch build (`torch==2.14.1` via the `cu132` index). Requires compatible NVIDIA GPU hardware and up-to-date NVIDIA drivers.
 
-### 4. Install Project-Specific Dependencies (Weeks 13–15)
-The root `requirements.txt` does not include the Generative AI, Streamlit, or document-processing packages used in Weeks 13–15.
+### 4. Install Project-Specific Dependencies (Weeks 13–16)
+The root `requirements.txt` does not include the Generative AI, Streamlit, or document-processing packages used in Weeks 13–16.
 
-**Weeks 13–14 (Gemini Chatbot & Prompt Summarizer):**
+**Weeks 13–14 & Week 16 (Gemini Chatbots & Prompt Summarizer):**
+Week 16 reuses the existing `Week-13/.venv` virtual environment and dependencies:
 ```powershell
 pip install google-genai==3.3.0 python-dotenv==1.2.4
 ```
@@ -308,21 +322,27 @@ pip install google-genai==3.3.0 python-dotenv==1.2.4
 pip install streamlit==1.67.0 google-genai==3.3.0 pypdf==7.1.1 python-docx==1.2.0 reportlab==5.1.0 python-dotenv==1.2.4
 ```
 
-### 5. Configure Environment Variables (Weeks 13–15)
+### 5. Configure Environment Variables (Weeks 13–16)
 Projects using the Google Gemini API load `GEMINI_API_KEY` from `Week-13/.env` (excluded from Git via `.gitignore`):
 ```env
 GEMINI_API_KEY=your_api_key_here
 ```
 > **Security Note:** Never commit `.env` files, API keys, or credentials to version control.
 
-### 6. Run TalentIQ (Week 15) & Unit Tests
+### 6. Run Applications & Unit Tests
+
+**TalentIQ (Week 15):**
 ```powershell
 cd Week-15
-streamlit run app.py
+..\Week-13\.venv\Scripts\streamlit.exe run app.py
+..\Week-13\.venv\Scripts\python.exe -m unittest discover -s . -p "test_*.py" -v
 ```
-Run unit tests:
+
+**Safer Gemini CLI Chatbot (Week 16):**
 ```powershell
-python -m unittest discover -s . -p "test_*.py" -v
+cd Week-16
+..\Week-13\.venv\Scripts\python.exe safe_chatbot.py
+..\Week-13\.venv\Scripts\python.exe -m unittest discover -s . -p "test_*.py" -v
 ```
 
 ---
