@@ -27,7 +27,8 @@ This repository serves as a central record of hands-on exercises, mini-projects,
 | **Phase 4: Generative AI & Prompt Engineering** | Weeks 13–14 | LLM fundamentals, Gemini API chatbot, structured prompt engineering | Completed |
 | **Phase 5: AI Application Engineering** | Week 15 | **TalentIQ — AI Resume Reviewer** (Streamlit + Gemini + ReportLab) | Completed |
 | **Phase 6: Responsible AI** | Week 16 | **Safer Gemini CLI Chatbot** (system instructions, guardrails, mocked tests) | Completed |
-| **Phase 7: Advanced AI Systems** | Weeks 17–24 | RAG, AI agents, APIs, evaluation, and production deployment | Upcoming |
+| **Phase 7: RAG Fundamentals** | Week 17 | **Document Ingestion & Chunking Pipeline** (`.txt`, `.pdf`, `.docx`, metadata, 18 passing tests) | Completed |
+| **Phase 8: Advanced AI Systems** | Weeks 18–24 | Embeddings, vector stores, retrieval & generation, AI agents, APIs, evaluation, and deployment | Upcoming |
 
 ---
 
@@ -90,7 +91,7 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 
 ## Six-Month Learning Roadmap (Weeks 1–24)
 
-### Completed Weeks (Weeks 1–16)
+### Completed Weeks (Weeks 1–17)
 
 | Week | Topic | Key Deliverable / Folder | Status |
 | :--- | :--- | :--- | :--- |
@@ -110,13 +111,15 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 | **14** | Prompt Engineering | [`Week-14/`](Week-14/) — Role/few-shot prompting, JSON outputs, retry logic | Completed |
 | **15** | AI Resume Reviewer (TalentIQ) | [`Week-15/`](Week-15/) — Streamlit SaaS UI, PDF/DOCX parser, Gemini analyzer, PDF export | Completed |
 | **16** | Responsible AI — Safer Gemini CLI Chatbot | [`Week-16/`](Week-16/) — System instructions, injection checks, guardrails, 12 passing unit tests | Completed |
+| **17** | RAG Fundamentals & Document Chunking Pipeline | [`Week-17/`](Week-17/) — Document ingestion (`.txt`, `.pdf`, `.docx`), light cleaning, fixed-size & recursive chunking, metadata, 18 passing unit tests | Completed |
 
-### Upcoming Roadmap (Weeks 17–24)
+### Upcoming Roadmap (Weeks 18–24)
 
 | Weeks | Planned Focus Areas | Status |
 | :--- | :--- | :--- |
-| **17–18** | Retrieval-Augmented Generation (RAG), vector search, and document Q&A | Upcoming |
-| **19–21** | AI agents, tool calling, and backend API development (FastAPI) | Upcoming |
+| **18** | Embeddings & Vector Stores | Upcoming |
+| **19** | Retrieval & Generation (Full RAG System) | Upcoming |
+| **20–21** | AI agents, tool calling, and backend API development (FastAPI) | Upcoming |
 | **22–24** | LLM evaluation, containerization, deployment, and capstone portfolio polish | Upcoming |
 
 ---
@@ -249,6 +252,19 @@ Interactive command-line chatbot connected to the Google Gemini API using `googl
 
 </details>
 
+<details>
+<summary><strong>Phase 7: RAG Fundamentals — Document Ingestion & Chunking Pipeline (Week 17 — Completed)</strong></summary>
+
+#### Week 17: RAG Fundamentals, Document Ingestion & Chunking Pipeline (`Week-17/`) — Completed
+- [`Week-17/README.md`](Week-17/README.md) — Overview, folder guide, scope note, and PowerShell run instructions
+- [`Week-17/rag_fundamentals.md`](Week-17/rag_fundamentals.md) — RAG fundamentals, RAG vs. fine-tuning, use cases, and full RAG architecture diagram (Weeks 17–19)
+- [`Week-17/chunking_strategies.md`](Week-17/chunking_strategies.md) — Chunking strategy comparison, `chunk_size`/`chunk_overlap` tradeoffs, metadata design, and format notes
+- `Week-17/chunking_pipeline.py` — Reusable pipeline for `.txt`, `.pdf` (page-level), and `.docx` (paragraph-aware) ingestion, light whitespace cleaning, fixed-size & recursive chunking with word-boundary overlap, metadata attachment, and JSON export
+- `Week-17/demo_chunking.py` — CLI demo comparing fixed-size vs. recursive chunking and exporting `Week-17/output/sample_rag_chunks.json` from `Week-17/sample_docs/sample_rag_notes.txt`
+- `Week-17/test_chunking_pipeline.py` — Automated `unittest` suite with 18 passing tests covering extraction, chunking, overlap, metadata, validation, error handling, and JSON export
+
+</details>
+
 ---
 
 ## Repository Structure
@@ -273,7 +289,8 @@ AI-Engineer-Learning-GitHub/
 ├── Week-13/                # LLM fundamentals & Gemini chatbot
 ├── Week-14/                # Prompt engineering summarizer
 ├── Week-15/                # TalentIQ — AI Resume Reviewer
-└── Week-16/                # Responsible AI — Safer Gemini CLI Chatbot
+├── Week-16/                # Responsible AI — Safer Gemini CLI Chatbot
+└── Week-17/                # RAG fundamentals & document chunking pipeline
 ```
 
 *(Week 12 is hosted in its own repository: [Student-Performance-Prediction](https://github.com/Nischal-Chauhan/Student-Performance-Prediction).)*

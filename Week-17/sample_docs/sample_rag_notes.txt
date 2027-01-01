@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation (RAG) is a technique that helps Large Language Models answer questions using external documents instead of relying only on memorized training data.
+
+When a user asks a question, a RAG system searches a prepared collection of document chunks, selects the most relevant passages, and provides those passages as context to the language model. This reduces hallucinations and lets applications cite the exact source file and page number.
+
+Before documents can be searched, they must be ingested, extracted, lightly cleaned, and split into smaller pieces called chunks. Good chunking preserves original casing, punctuation, and sentence readability so that meaning is not lost.
+
+Two common chunking parameters are chunk_size and chunk_overlap. Chunk size limits how long each chunk can be, while chunk overlap repeats a small amount of text between neighboring chunks so ideas sitting on a boundary stay connected.
+
+Finally, every chunk carries metadata such as the source filename, file type, page number, strategy name, chunk index, total chunk count, and character count. In Week 18 and Week 19, these exact chunks and metadata will be converted into embeddings and stored in a vector database for retrieval and grounded Q&A.
